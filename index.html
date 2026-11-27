@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrossFit 8020 | CrossFit &amp; Hyrox Gym in Portadown, Northern Ireland</title>
+<meta name="description" content="CrossFit 8020 in Portadown: coached CrossFit and Hyrox classes, personal training and nutrition in a 10,000 sq ft facility. Beginners welcome. Book an intro.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  /* =========================================================
+     BRAND: 8020 red, taken from their logo
+     ========================================================= */
+  :root{
+    --red:#ef1f3f;
+    --red-10:rgba(239,31,63,.10);
+    --red-20:rgba(239,31,63,.22);
+    --red-40:rgba(239,31,63,.40);
+    --bg:#0f0f0f;
+    --bg-2:#1a1a1a;
+    --surface:rgba(255,255,255,.04);
+    --surface-hover:rgba(255,255,255,.08);
+    --border:rgba(255,255,255,.10);
+    --text:#ffffff;
+    --text-2:#e4e4e7;
+    --text-3:#a1a1aa;
+    --muted:#71717a;
+    --ink:#09090b;
+    --ink-3:#52525b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:88px;overflow-x:hidden}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(135deg,var(--bg),var(--bg-2));color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{width:min(1280px,100% - 40px);margin-inline:auto}
+  .wrap-wide{width:min(1440px,100% - 40px);margin-inline:auto}
+  section{padding:64px 0}
+  @media(min-width:768px){section{padding:96px 0}}
+
+  /* Typography (mirrors PMI scale) */
+  .display-xl{font-size:clamp(2.6rem,7vw,5.25rem);line-height:1.05;letter-spacing:-.025em;font-weight:800}
+  .display-md{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.15;letter-spacing:-.02em;font-weight:800}
+  .heading-xl{font-size:1.5rem;line-height:1.3;font-weight:700;letter-spacing:-.01em}
+  .heading-md{font-size:1.125rem;line-height:1.4;font-weight:700}
+  .body-xl{font-size:1.2rem}
+  .body-lg{font-size:1.075rem}
+  .body-sm{font-size:.9rem}
+  .red{color:var(--red)}
+  .center{text-align:center}
+  .label{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;color:var(--red);font-size:.8rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+  .label::before,.label::after{content:"";width:32px;height:1px;background:var(--red)}
+  .label{white-space:nowrap}
+  @media (max-width:420px){.label{font-size:.72rem;letter-spacing:.16em}.label::before,.label::after{width:20px}}
+  .sec-head{text-align:center;margin-bottom:56px}
+  .sec-head p{color:var(--text-3);max-width:640px;margin:14px auto 0}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;border-radius:10px;font-weight:700;font-size:1.05rem;border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;font-family:inherit}
+  .btn-red{background:var(--red);color:#fff;box-shadow:0 8px 30px var(--red-40)}
+  .btn-red:hover{transform:translateY(-2px);box-shadow:0 12px 40px var(--red-40)}
+  .btn-outline{border-color:var(--red);color:var(--red);background:transparent}
+  .btn-outline:hover{background:var(--red);color:#fff}
+  .btn-lg{padding:17px 34px;font-size:1.1rem}
+  .btn svg{width:20px;height:20px}
+
+  /* Placeholder markers (remove .ph once real details are in) */
+  .ph{background:#fff3a3;color:#3a3200;padding:0 5px;border-radius:4px;font-weight:600}
+  .demo-bar{position:relative;z-index:60;background:#fff3a3;color:#3a3200;font-size:.82rem;text-align:center;padding:7px 16px;height:32px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  @media (max-width:600px){.demo-bar .long{display:none}}
+
+  /* Image slots: show a labelled box if the photo file isn't uploaded yet */
+  .img{position:relative;overflow:hidden;background:repeating-linear-gradient(135deg,#1d1d1d 0 14px,#232323 14px 28px)}
+  .img img{width:100%;height:100%;object-fit:cover}
+  .img.missing::after{content:attr(data-label);position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:12px;color:#8a8a8a;font-size:.85rem;font-weight:600;border:1px dashed #ffffff30;border-radius:inherit}
+  .light .img{background:repeating-linear-gradient(135deg,#ececec 0 14px,#f4f4f4 14px 28px)}
+  .light .img.missing::after{color:#888;border-color:#00000025}
+
+  /* Scroll animations */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.is-visible{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+  /* ================= HEADER ================= */
+  header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s,border-color .4s,box-shadow .4s;border-bottom:1px solid transparent}
+  header.scrolled{background:rgba(0,0,0,.9);backdrop-filter:blur(18px);border-color:var(--border);box-shadow:0 20px 40px #0006}
+  body.has-demo header{top:32px}
+  body.has-demo header.scrolled{top:0}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:88px}
+  .logo-tile{display:inline-flex;align-items:center;justify-content:center;background:var(--red);border-radius:12px;padding:9px 13px;box-shadow:0 8px 24px var(--red-20);transition:transform .3s}
+  .logo-tile:hover{transform:scale(1.06)}
+  .logo-tile img{height:50px;width:auto;display:block}
+  footer .logo-tile img{height:60px}
+  @media (max-width:600px){.logo-tile{padding:7px 11px;border-radius:10px}.logo-tile img{height:42px}}
+  .nav-links{display:flex;gap:36px;list-style:none}
+  .nav-links a{color:#d4d4d8;font-weight:600;font-size:1.02rem;position:relative;padding:8px 0;transition:color .3s}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--red);border-radius:3px;transition:width .3s}
+  .nav-links a:hover{color:var(--red)}
+  .nav-links a:hover::after{width:100%}
+  .nav .btn{padding:11px 22px;font-size:.95rem;box-shadow:none}
+  .burger{display:none;background:none;border:0;color:#d4d4d8;padding:10px;cursor:pointer;border-radius:12px}
+  .burger svg{width:28px;height:28px}
+  .mobile-menu{display:none}
+  @media (max-width:1000px){
+    .nav-links,.nav>.btn{display:none}
+    .burger{display:block}
+    .mobile-menu{background:rgba(0,0,0,.96);backdrop-filter:blur(18px);border-top:1px solid var(--border);border-radius:0 0 24px 24px;padding:20px 24px 28px}
+    .mobile-menu.open{display:block}
+    .mobile-menu a{display:block;padding:15px 18px;border-radius:14px;font-size:1.2rem;font-weight:600;color:#d4d4d8}
+    .mobile-menu a:hover{background:var(--surface-hover);color:#fff}
+    .mobile-menu .btn{display:flex;width:100%;margin-top:14px;color:#fff}
+  }
+
+  /* ================= HERO ================= */
+  .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:150px 0 90px}
+  .hero-bg{position:absolute;inset:0;z-index:0;background:#111 url("images/hero.jpg") center 40%/cover no-repeat}
+  .hero-bg::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.72),rgba(0,0,0,.82),rgba(0,0,0,.72))}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.55),transparent 50%,rgba(0,0,0,.85))}
+  .hero-inner{position:relative;z-index:2;max-width:980px;padding:0 20px}
+  .hero h1{margin-bottom:28px}
+  .hero p{color:#d4d4d8;max-width:720px;margin:0 auto 40px}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-bottom:48px}
+  .proof{display:inline-flex;align-items:center;gap:20px}
+  .avatars{display:flex}
+  .avatars .img{width:48px;height:48px;border-radius:50%;border:3px solid #fff;margin-left:-12px;box-shadow:0 6px 16px #0008;background:#333}
+  .avatars .img:first-child{margin-left:0}
+  .avatars .img.missing::after{content:"";border:0}
+  .avatars .plus{width:48px;height:48px;border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;margin-left:-12px;border:3px solid #fff;font-weight:800;font-size:1.4rem}
+  .stars{display:flex;gap:3px;margin-bottom:4px}
+  .stars svg{width:19px;height:19px;fill:#fff}
+  .proof small{color:#d4d4d8;font-size:.85rem;font-weight:500}
+  .hero-anim{opacity:0;transform:translateY(20px);animation:heroIn .8s ease forwards}
+  @keyframes heroIn{to{opacity:1;transform:none}}
+
+  /* ================= COMMUNITY (light) ================= */
+  .light{background:#fff;color:var(--ink)}
+  .light .display-md,.light .heading-xl{color:var(--ink)}
+  .story{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-bottom:72px}
+  .story .img{height:500px;border-radius:24px;box-shadow:0 25px 50px -12px #0005}
+  .story-text p{color:var(--ink-3);margin-top:20px}
+  @media (max-width:960px){.story{grid-template-columns:1fr;gap:36px}.story .img{height:340px}}
+  .help{background:linear-gradient(135deg,#f9fafb,#f3f4f6);border:1px solid #e5e7eb;border-radius:24px;padding:48px}
+  .help h3{text-align:center;margin-bottom:36px}
+  .help-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1000px;margin:0 auto}
+  .help-card{background:#fff;border-radius:18px;padding:24px;display:flex;gap:16px;box-shadow:0 1px 3px #0000001a;transition:box-shadow .3s}
+  .help-card:hover{box-shadow:0 10px 25px #00000014}
+  .help-card .ic{width:48px;height:48px;border-radius:12px;background:#fee2e2;color:var(--red);display:grid;place-items:center;flex:0 0 auto}
+  .help-card .ic svg{width:24px;height:24px}
+  .help-card h4{font-weight:700;margin-bottom:4px;color:#111}
+  .help-card p{font-size:.9rem;color:var(--ink-3)}
+  @media (max-width:760px){.help{padding:28px 18px}.help-grid{grid-template-columns:1fr}}
+
+  /* ================= STATS ================= */
+  .stats{padding:0;background:var(--red)}
+  .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+  .stat{padding:38px 16px;text-align:center;border-right:1px solid rgba(255,255,255,.2)}
+  .stat:last-child{border-right:0}
+  .stat b{display:block;font-size:clamp(2.1rem,5vw,3.2rem);font-weight:900;line-height:1;letter-spacing:-.03em}
+  .stat span{font-size:.9rem;font-weight:600;opacity:.92}
+  @media (max-width:760px){.stats .wrap{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.2)}}
+
+  /* ================= PROGRAMS ================= */
+  .programs{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .program{border-radius:20px;overflow:hidden;background:var(--surface);border:1px solid var(--border);transition:transform .3s,border-color .3s,box-shadow .3s;display:flex;flex-direction:column}
+  .program:hover{transform:translateY(-4px);border-color:var(--red-40);box-shadow:0 0 30px rgba(239,31,63,.15)}
+  .program .img{height:240px}
+  .icon-panel{height:240px;display:grid;place-items:center;color:var(--red);background:radial-gradient(circle at 50% 45%,var(--red-20),transparent 65%),#151515}
+  .icon-panel svg{width:92px;height:92px}
+  .program-body{padding:24px;display:flex;flex-direction:column;flex:1}
+  .program-body p{color:var(--text-3);font-size:.92rem;margin:8px 0 18px;flex:1}
+  .program-body a{color:var(--red);font-weight:700;font-size:.92rem;display:inline-flex;gap:6px;align-items:center}
+  @media (max-width:1100px){.programs{grid-template-columns:1fr 1fr}}
+  @media (max-width:600px){.programs{grid-template-columns:1fr}}
+
+  /* ================= PERFORMANCE ================= */
+  .perf{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+  .perf-img{position:relative}
+  .perf-img .img{height:600px;border-radius:24px;box-shadow:0 25px 50px -12px #000a}
+  .perf-badge{position:absolute;right:-18px;bottom:36px;background:var(--red);border-radius:18px;padding:18px 22px;display:flex;align-items:center;gap:14px;box-shadow:0 20px 40px var(--red-40)}
+  .perf-badge b{font-size:2.6rem;font-weight:900;line-height:1;letter-spacing:-.03em}
+  .perf-badge span{font-size:.8rem;font-weight:600;line-height:1.3}
+  .perf-list{list-style:none;margin-top:30px;display:grid;gap:22px}
+  .perf-list li{display:flex;gap:18px;align-items:flex-start;padding-bottom:22px;border-bottom:1px solid var(--border)}
+  .perf-list li:last-child{border-bottom:0;padding-bottom:0}
+  .perf-list .n{font-weight:900;color:var(--red);font-size:1.1rem;min-width:28px}
+  .perf-list b{font-size:1.08rem}
+  .perf-list p{color:var(--text-3);font-size:.95rem;margin-top:2px}
+  @media (max-width:960px){.perf{grid-template-columns:1fr;gap:40px}.perf-img .img{height:440px}.perf-badge{right:12px;bottom:-18px}}
+
+  .insta-cta{text-align:center;margin-top:34px}
+  .insta-cta a{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:10px;border:1px solid var(--border);font-weight:700;color:var(--text-2);transition:border-color .2s,color .2s}
+  .insta-cta a:hover{border-color:var(--red);color:#fff}
+  .insta-cta svg{width:20px;height:20px;color:var(--red)}
+
+  /* ================= GALLERY ================= */
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:480px;gap:16px}
+  .gallery .img{border-radius:20px}
+  .gallery .img img{transition:transform .6s ease}
+  .gallery .img:hover img{transform:scale(1.04)}
+  @media (max-width:860px){.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:300px}.gallery .img:last-child{grid-column:span 2;height:260px}}
+
+  /* ================= REVIEWS ================= */
+  .reviews{background:var(--bg)}
+  .marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+  .marquee-track{display:flex;gap:20px;width:max-content;animation:marquee 55s linear infinite;padding:4px 0}
+  .marquee:hover .marquee-track{animation-play-state:paused}
+  @keyframes marquee{to{transform:translateX(calc(-50% - 10px))}}
+  @media (prefers-reduced-motion:reduce){.marquee{overflow-x:auto}.marquee-track{animation:none}}
+  .review{width:380px;flex:0 0 auto;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:26px;transition:border-color .3s}
+  .review:hover{border-color:var(--red-40)}
+  .review blockquote{flex:1}
+  .review .stars{display:flex;gap:3px}
+  .review .stars svg{fill:var(--red);width:17px;height:17px}
+  .review p{color:var(--text-2);font-size:.95rem;margin:12px 0 18px}
+  .reviewer{display:flex;align-items:center;gap:12px}
+  .reviewer .av{width:40px;height:40px;border-radius:50%;background:var(--red-20);color:var(--red);display:grid;place-items:center;font-weight:800}
+  .reviewer small{display:block;color:var(--muted);font-size:.78rem}
+  .review-cta{text-align:center;margin-top:36px}
+  .review-cta a{display:inline-flex;gap:8px;align-items:center;padding:10px 20px;border-radius:10px;border:1px solid var(--border);color:var(--text-3);font-size:.9rem;font-weight:600}
+  @media (max-width:600px){.review{width:300px;padding:22px}}
+
+  /* ================= COACHES ================= */
+  .coaches{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+  .coach{text-align:center}
+  .coach .img{aspect-ratio:4/5;border-radius:20px;margin-bottom:16px;border:1px solid var(--border)}
+  .coach .img.missing::after{content:attr(data-initials);font-size:2.6rem;font-weight:900;color:var(--red);border:0}
+  .coach h3{font-size:1.15rem;font-weight:700}
+  .coach .role{color:var(--red);font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-top:2px}
+  .coach .bio{color:var(--text-3);font-size:.88rem;margin-top:8px;line-height:1.5}
+  @media (max-width:1000px){.coaches{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:480px){.coaches{grid-template-columns:1fr 1fr;gap:16px}.coach .bio{font-size:.8rem}}
+
+  /* ================= FEATURES ================= */
+  .features{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .feature{position:relative;border-radius:18px;padding:30px;background:var(--surface);border:1px solid var(--border);transition:transform .3s,background .3s,border-color .3s,box-shadow .3s}
+  .feature:hover{transform:translateY(-4px);background:var(--surface-hover);border-color:var(--red-40);box-shadow:0 0 30px rgba(239,31,63,.15)}
+  .feature .ic{width:56px;height:56px;border-radius:14px;background:var(--red-10);border:1px solid var(--red-20);color:var(--red);display:grid;place-items:center;margin-bottom:20px}
+  .feature .ic svg{width:26px;height:26px}
+  .feature p{color:var(--text-3);font-size:.92rem;margin-top:6px}
+  @media (max-width:960px){.features{grid-template-columns:1fr 1fr}}
+  @media (max-width:600px){.features{grid-template-columns:1fr}}
+
+  /* ================= TIMETABLE ================= */
+  .tt{background:var(--bg-2)}
+  .days{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+  .days button{border:1px solid var(--border);background:var(--surface);color:var(--text-2);padding:10px 20px;border-radius:10px;font:600 .95rem Inter,sans-serif;cursor:pointer;transition:all .2s}
+  .days button:hover{border-color:var(--red-40)}
+  .days button[aria-selected="true"]{background:var(--red);border-color:var(--red);color:#fff}
+  .slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;max-width:1000px;margin:0 auto}
+  .slot{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--red);border-radius:12px;padding:16px 18px;display:flex;justify-content:space-between;align-items:center}
+  .slot b{font-size:1.3rem;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+  .slot span{font-size:.85rem;color:var(--text-3);text-align:right}
+  .slot span{font-weight:600;color:var(--text-2)}
+  .slot small{display:block;font-weight:500;color:var(--text-3);font-size:.78rem}
+  .slot.t-hy{border-left-color:#ffffff}
+  .slot.t-rs{border-left-color:#71717a}
+  .slot.t-bg{border-left-color:#fbbf8a}
+  .tt-legend{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;margin-top:24px;font-size:.85rem;color:var(--text-3)}
+  .tt-legend span{display:inline-flex;align-items:center;gap:8px}
+  .tt-legend span::before{content:"";width:12px;height:12px;border-radius:3px;background:var(--red)}
+  .tt-legend .t-hy::before{background:#fff}
+  .tt-legend .t-rs::before{background:#71717a}
+  .tt-legend .t-bg::before{background:#fbbf8a}
+
+  /* ================= TRIAL FORM (light) ================= */
+  .trial{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .trial .ticks{list-style:none;margin-top:28px;display:grid;gap:14px}
+  .trial .ticks li{display:flex;gap:12px;align-items:flex-start;color:var(--ink-3)}
+  .trial .ticks svg{width:22px;height:22px;color:var(--red);flex:0 0 auto;margin-top:2px}
+  form{background:#fff;border:1px solid #e5e7eb;border-radius:24px;padding:34px;box-shadow:0 25px 50px -12px #0002;display:grid;gap:16px}
+  label{display:grid;gap:6px;font-size:.88rem;font-weight:600;color:#27272a}
+  input,select,textarea{font:inherit;font-size:1rem;padding:13px 14px;border-radius:10px;border:1.5px solid #e4e4e7;background:#fafafa;color:var(--ink);width:100%}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red);background:#fff}
+  textarea{min-height:90px;resize:vertical}
+  .small{font-size:.8rem;color:#71717a}
+  .form-done{display:none;text-align:center;padding:30px 10px}
+  .form-done .heading-xl{margin-bottom:8px}
+  @media (max-width:900px){.trial{grid-template-columns:1fr;gap:36px}form{padding:24px}}
+
+  /* ================= FAQ ================= */
+  .faq{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px;max-width:1150px;margin:0 auto}
+  details{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:0 22px;transition:border-color .3s}
+  details[open]{border-color:var(--red-40)}
+  summary{list-style:none;cursor:pointer;padding:20px 0;font-weight:600;display:flex;justify-content:space-between;gap:16px;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";flex:0 0 auto;width:28px;height:28px;border-radius:50%;background:var(--surface-hover);display:grid;place-items:center;font-size:1.2rem;color:var(--text-3);transition:transform .25s,background .25s,color .25s}
+  details[open] summary::after{transform:rotate(45deg);background:var(--red);color:#fff}
+  details p{color:var(--text-3);padding-bottom:20px;font-size:.95rem}
+  .faq-foot{text-align:center;color:var(--text-3);margin-top:30px}
+  .faq-foot a{color:var(--red);font-weight:700}
+  @media (max-width:860px){.faq{grid-template-columns:1fr}}
+
+  /* ================= MAP ================= */
+  .map{height:380px;border-radius:24px;overflow:hidden;border:1px solid var(--border)}
+  .map iframe{width:100%;height:100%;border:0;filter:grayscale(1) invert(.92) contrast(.88)}
+
+  /* ================= FOOTER ================= */
+  footer{background:#000;border-top:1px solid var(--border);padding:72px 0 30px}
+  .foot{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:40px}
+  .foot p,.foot li{color:var(--text-3);font-size:.92rem}
+  .foot h4{font-size:1rem;font-weight:700;margin-bottom:16px}
+  .foot ul{list-style:none;display:grid;gap:10px}
+  .foot ul a:hover{color:var(--red)}
+  .foot .contact li{display:flex;gap:10px;align-items:flex-start}
+  .foot .contact svg{width:18px;height:18px;color:var(--red);flex:0 0 auto;margin-top:3px}
+  .hours li{display:flex;justify-content:space-between;gap:12px}
+  .socials{display:flex;gap:10px;margin-top:18px}
+  .socials a{width:42px;height:42px;border-radius:10px;background:var(--surface-hover);display:grid;place-items:center;transition:background .2s}
+  .socials a:hover{background:var(--red)}
+  .socials svg{width:19px;height:19px}
+  .foot-bottom{margin-top:56px;padding-top:24px;border-top:1px solid var(--border);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--muted);font-size:.82rem}
+  @media (max-width:960px){.foot{grid-template-columns:1fr 1fr}}
+  @media (max-width:560px){.foot{grid-template-columns:1fr}}
+
+  /* Mobile sticky CTA */
+  .sticky-cta{position:fixed;left:16px;right:16px;bottom:16px;z-index:40;display:none;transform:translateY(160%);visibility:hidden;transition:transform .35s,visibility .35s}
+  .sticky-cta.show{transform:none;visibility:visible}
+  .sticky-cta .btn{width:100%}
+  @media (max-width:700px){.sticky-cta{display:block}footer{padding-bottom:100px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ExerciseGym",
+  "name":"CrossFit 8020",
+  "description":"Coached CrossFit and Hyrox classes, personal training and nutrition in a 10,000 sq ft facility in Portadown, Northern Ireland.",
+  "url":"https://www.crossfit8020.com",
+  "image":"https://www.crossfit8020.com/images/hero.jpg",
+  "address":{"@type":"PostalAddress","streetAddress":"Unit 25, Mahon Industrial Estate","addressLocality":"Portadown","addressRegion":"Co. Armagh","postalCode":"BT62 3EH","addressCountry":"GB"},
+  "telephone":"+44 7742 063331",
+  "email":"crossfit8020coaches@gmail.com",
+  "areaServed":["Portadown","Lurgan","Craigavon","Banbridge","Armagh"],
+  "sameAs":["https://www.instagram.com/8020crossfit_hyrox/","https://www.facebook.com/Crossfit8020/"]
+}
+</script>
+</head>
+<body class="has-demo">
+
+<!-- DEMO BAR: delete this div (and class="has-demo" on body) before going live -->
+<div class="demo-bar"><b>Demo draft.</b> <span class="ph">Highlighted</span> = placeholder<span class="long"> to confirm with the gym</span>.</div>
+
+<!-- ================= HEADER ================= -->
+<header id="header">
+  <div class="wrap-wide">
+    <div class="nav">
+      <a href="#top" class="logo-tile" aria-label="CrossFit 8020 home"><img src="images/logo-8020.svg" alt="8020"></a>
+      <ul class="nav-links">
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#coaches">Coaches</a></li>
+        <li><a href="#timetable">Timetable</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#book-intro" class="btn btn-red">Get Started</a>
+      <button class="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#programs">Programs</a>
+      <a href="#coaches">Coaches</a>
+      <a href="#timetable">Timetable</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="#book-intro" class="btn btn-red">Get Started</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-bg" role="img" aria-label="Member deadlifting on the gym floor at CrossFit 8020"></div>
+    <div class="hero-inner">
+      <div class="label hero-anim">CrossFit &amp; Hyrox in Portadown</div>
+      <h1 class="display-xl hero-anim" style="animation-delay:.05s">The Best Hour <span class="red">Of Your Day</span> Starts Here</h1>
+      <p class="body-xl hero-anim" style="animation-delay:.1s">Coached CrossFit and Hyrox classes in one of the biggest training facilities in Ireland. Whether it's day one or you're chasing the podium, our coaches will get you there.</p>
+      <div class="hero-ctas hero-anim" style="animation-delay:.2s">
+        <a href="#book-intro" class="btn btn-red btn-lg">Book An Intro
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="proof hero-anim" style="animation-delay:.3s">
+        <div class="avatars">
+          <div class="img"><img src="images/member-1.jpg" alt=""></div>
+          <div class="img"><img src="images/member-2.jpg" alt=""></div>
+          <div class="img"><img src="images/member-3.jpg" alt=""></div>
+          <div class="plus">+</div>
+        </div>
+        <div style="text-align:left">
+          <div class="stars" aria-label="5 stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg>
+          </div>
+          <small>Growing Community</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= COMMUNITY ================= -->
+  <section class="light">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="label">Our Community</div>
+        <h2 class="display-md">Beginners and elite athletes, training side by side</h2>
+      </div>
+      <div class="story">
+        <div class="img reveal" data-label="Community photo: a busy class or group shot"><img src="images/community.jpg" alt="The CrossFit 8020 community" loading="lazy"></div>
+        <div class="story-text reveal">
+          <h3 class="heading-xl">Your journey starts here</h3>
+          <p class="body-lg">Walking into a CrossFit gym for the first time can feel like a big step. We get it. That's why every new member starts with a coach who takes the time to get to know you, your goals and where you're starting from.</p>
+          <p class="body-lg">Every class is fully coached and every workout is scaled to you. You'll train alongside total beginners and some of the top competitive athletes in Ireland, and everyone gets the same attention.</p>
+          <p class="body-lg">No gimmicks and no quick fixes. Just great coaching, a community that pushes you on, and results that last.</p>
+        </div>
+      </div>
+      <div class="help reveal">
+        <h3 class="heading-xl">We help people who:</h3>
+        <div class="help-grid">
+          <div class="help-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17l-8.5-8.5-5 5L2 7"/><path d="M16 17h6v-6"/></svg></div><div><h4>Are stuck in a rut</h4><p>Doing the same workouts on their own and not seeing progress.</p></div></div>
+          <div class="help-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M16 3.1a4 4 0 0 1 0 7.8M21 21v-2a4 4 0 0 0-3-3.9"/></svg></div><div><h4>Want guidance</h4><p>Need structure, accountability and a coach in their corner.</p></div></div>
+          <div class="help-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><div><h4>Feel intimidated</h4><p>Are tired of feeling lost or unmotivated in a commercial gym.</p></div></div>
+          <div class="help-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div><div><h4>Are ready for a challenge</h4><p>Want to get fitter and stronger, or train for their first Hyrox or competition.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STATS ================= -->
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><b>10,000</b><span>sq ft facility</span></div>
+      <div class="stat"><b>41</b><span>classes a week</span></div>
+      <div class="stat"><b>60</b><span>minute coached classes</span></div>
+      <div class="stat"><b>7th</b><span>in Europe, 2021 Team Quarterfinals</span></div>
+    </div>
+  </div>
+
+  <!-- ================= PROGRAMS ================= -->
+  <section id="programs">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="label">Our Programs</div>
+        <h2 class="display-md">Find The Training <span class="red">That Fits You</span></h2>
+      </div>
+      <div class="programs">
+        <article class="program reveal">
+          <div class="img" data-label="CrossFit class photo"><img src="images/crossfit.jpg" alt="Box jumps during a class at CrossFit 8020" loading="lazy" style="object-position:center 60%"></div>
+          <div class="program-body"><h3 class="heading-md">CrossFit Classes</h3><p>60-minute coached classes covering strength, conditioning and skills, scaled for every level. 3 to 5 sessions a week works best.</p><a href="#book-intro">Try a class →</a></div>
+        </article>
+        <article class="program reveal">
+          <div class="img" data-label="Hyrox training photo"><img src="images/hyrox.jpg" alt="Members on the rowers at CrossFit 8020" loading="lazy" style="object-position:center 35%"></div>
+          <div class="program-body"><h3 class="heading-md">Hyrox</h3><p>Running, sleds, wall balls and everything in between. Train for your first Hyrox or chase a new PB with structured race prep.</p><a href="#book-intro">Get started →</a></div>
+        </article>
+        <article class="program reveal">
+          <div class="img" data-label="1-to-1 coaching photo"><img src="images/personal-training.jpg" alt="Member back squatting at CrossFit 8020" loading="lazy" style="object-position:center 40%"></div>
+          <div class="program-body"><h3 class="heading-md">Personal Training</h3><p>One-to-one coaching built around you, whether you're learning the lifts, coming back from time off or preparing to compete.</p><a href="#book-intro">Enquire →</a></div>
+        </article>
+        <article class="program reveal">
+          <div class="img" data-label="Nutrition photo"><img src="images/nutrition.jpg" alt="Healthy whole foods: salmon, fruit, vegetables and pulses" loading="lazy"></div>
+          <div class="program-body"><h3 class="heading-md">Nutrition</h3><p>Practical nutrition advice that fits real life, so the work you put in at the gym actually shows up in how you look, feel and perform.</p><a href="#book-intro">Find out more →</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PERFORMANCE (8020-specific) ================= -->
+  <section class="perf-sec" style="padding-top:0">
+    <div class="wrap perf">
+      <div class="perf-img reveal">
+        <div class="img" data-label="Athlete photo"><img src="images/performance.jpg" alt="Athlete on the sled pull at CrossFit 8020" loading="lazy" style="object-position:center 30%"></div>
+        <div class="perf-badge"><b>7th</b><span>in Europe<br>2021 Team Quarterfinals</span></div>
+      </div>
+      <div class="reveal">
+        <div class="label">Performance</div>
+        <h2 class="display-md">From Your First Class To <span class="red">The Competition Floor</span></h2>
+        <p class="body-lg" style="color:var(--text-3);margin-top:16px">Most of our members train for health, strength and a better hour of their day. But if you want to compete, you're in the right place. 8020 has a long track record of developing some of the best CrossFit athletes in Ireland.</p>
+        <ul class="perf-list">
+          <li><span class="n">01</span><div><b>Team CrossFit 8020</b><p>Finished 7th in Europe at the 2021 CrossFit Team Quarterfinals.</p></div></li>
+          <li><span class="n">02</span><div><b>Ireland's top-ranked man</b><p>Home gym of the top-ranked male athlete in Ireland in the 2022 CrossFit Open.</p></div></li>
+          <li><span class="n">03</span><div><b>Coached by a Games athlete</b><p>Coach Emma has competed at the CrossFit Games, so you're learning from someone who's been to the very top.</p></div></li>
+          <li><span class="n">04</span><div><b>Hyrox race prep</b><p>Structured training for your first Hyrox or your next PB, from the run to the wall balls.</p></div></li>
+        </ul>
+        <a href="#book-intro" class="btn btn-outline" style="margin-top:30px">Talk To A Coach About Competing</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALLERY ================= -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="label">Inside 8020</div>
+        <h2 class="display-md">Room To Train. <span class="red">People To Push You.</span></h2>
+        <p>A purpose-built 10,000 sq ft facility with over £1 million invested in space and equipment. Come see it for yourself.</p>
+      </div>
+      <div class="gallery reveal">
+        <div class="img" data-label="Gym photo 1"><img src="images/gallery-1.jpg" alt="Member working on bar dips at CrossFit 8020" loading="lazy"></div>
+        <div class="img" data-label="Gym photo 2"><img src="images/gallery-2.jpg" alt="Two members smiling after a session at CrossFit 8020" loading="lazy" style="object-position:center 30%"></div>
+        <div class="img" data-label="Gym photo 3"><img src="images/gallery-3.jpg" alt="The CrossFit 8020 building at Unit 25, Mahon Industrial Estate" loading="lazy" style="object-position:center 35%"></div>
+      </div>
+      <div class="insta-cta reveal"><a href="https://www.instagram.com/8020crossfit_hyrox/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Follow @8020crossfit_hyrox</a></div>
+    </div>
+  </section>
+
+  <!-- ================= REVIEWS ================= -->
+  <section class="reviews">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="label">Real Reviews</div>
+        <h2 class="display-md">What Our Members Say</h2>
+        <p>Don't just take our word for it. Hear from the people who train with us every day.</p>
+      </div>
+      <!-- Real Google reviews (5 stars). The track is duplicated so the marquee loops seamlessly. -->
+    </div>
+    <div class="marquee reveal" aria-label="Member reviews">
+      <div class="marquee-track"><figure class="review"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg></div><blockquote><p>8020 is the best gym I have ever been to, and actually lasted at for more than a year. Coaches are fantastic, they encourage and push you every session.</p></blockquote><figcaption class="reviewer"><div class="av">L</div><div><b>Lorraine N.</b><small>Google Review</small></div></figcaption></figure><figure class="review"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg></div><blockquote><p>I have been training here since 2014 and I would recommend it to anyone without hesitation. The best coaching, programming, facility, only the best equipment.</p></blockquote><figcaption class="reviewer"><div class="av">C</div><div><b>Claire W.</b><small>Google Review</small></div></figcaption></figure><figure class="review"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg></div><blockquote><p>I can't speak highly enough of 8020. The coaching, equipment and knowledge of the staff is second to none.</p></blockquote><figcaption class="reviewer"><div class="av">P</div><div><b>Paul B.</b><small>Google Review</small></div></figcaption></figure><figure class="review"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg></div><blockquote><p>I've been a member of 8020 Health &amp; Fitness for 12 years, and at 42 years old I can confidently say it's one of the best investments I've made in my health…</p></blockquote><figcaption class="reviewer"><div class="av">C</div><div><b>Clair Q.</b><small>Google Review</small></div></figcaption></figure><figure class="review"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg></div><blockquote><p>The coaches, classes, programming and the people make 8020 the best place, the best gym and the best choice I've ever made!</p></blockquote><figcaption class="reviewer"><div class="av">A</div><div><b>Alison G.</b><small>Google Review</small></div></figcaption></figure><figure class="review" aria-hidden="true"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg></div><blockquote><p>8020 is the best gym I have ever been to, and actually lasted at for more than a year. Coaches are fantastic, they encourage and push you every session.</p></blockquote><figcaption class="reviewer"><div class="av">L</div><div><b>Lorraine N.</b><small>Google Review</small></div></figcaption></figure><figure class="review" aria-hidden="true"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg></div><blockquote><p>I have been training here since 2014 and I would recommend it to anyone without hesitation. The best coaching, programming, facility, only the best equipment.</p></blockquote><figcaption class="reviewer"><div class="av">C</div><div><b>Claire W.</b><small>Google Review</small></div></figcaption></figure><figure class="review" aria-hidden="true"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg></div><blockquote><p>I can't speak highly enough of 8020. The coaching, equipment and knowledge of the staff is second to none.</p></blockquote><figcaption class="reviewer"><div class="av">P</div><div><b>Paul B.</b><small>Google Review</small></div></figcaption></figure><figure class="review" aria-hidden="true"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg></div><blockquote><p>I've been a member of 8020 Health &amp; Fitness for 12 years, and at 42 years old I can confidently say it's one of the best investments I've made in my health…</p></blockquote><figcaption class="reviewer"><div class="av">C</div><div><b>Clair Q.</b><small>Google Review</small></div></figcaption></figure><figure class="review" aria-hidden="true"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg></div><blockquote><p>The coaches, classes, programming and the people make 8020 the best place, the best gym and the best choice I've ever made!</p></blockquote><figcaption class="reviewer"><div class="av">A</div><div><b>Alison G.</b><small>Google Review</small></div></figcaption></figure></div>
+    </div>
+    <div class="wrap">
+      <div class="review-cta"><a href="https://www.google.com/search?q=CrossFit+8020+Portadown+reviews" target="_blank" rel="noopener">Read all our Google reviews ↗</a></div>
+    </div>
+  </section>
+
+  <!-- ================= COACHES ================= -->
+  <section id="coaches">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="label">Our Coaches</div>
+        <h2 class="display-md">Coached By People <span class="red">Who Care</span></h2>
+        <p>A small team of experienced coaches who know your name, your goals and how to get you there, whether it's your first class or your next competition.</p>
+      </div>
+      <div class="coaches">
+        <div class="coach reveal"><div class="img" data-initials="NL"><img src="images/coach-neil.jpg" alt="Neil, owner and head coach, competing" loading="lazy" style="object-position:center top"></div><h3>Neil</h3><p class="role">Owner &amp; Head Coach</p><p class="bio">Has coached athletes up to CrossFit Regionals level, with a background in athletics, endurance racing and physique competition.</p></div>
+        <div class="coach reveal"><div class="img" data-initials="E"><img src="images/coach-emma.jpg" alt="Coach Emma" loading="lazy" style="object-position:40% top"></div><h3>Emma</h3><p class="role">Coach</p><p class="bio">Competed at the CrossFit Games, and knows exactly what it feels like to walk in on day one.</p></div>
+        <div class="coach reveal"><div class="img" data-initials="DA"><img src="images/coach-david.jpg" alt="Dave, strength coach" loading="lazy" style="object-position:center top"></div><h3>Dave</h3><p class="role">Strength Coach</p><p class="bio">Lifts very heavy, but will happily spend a whole class making sure your first squat is a good one.</p></div>
+        <div class="coach reveal"><div class="img" data-initials="J"><img src="images/coach-joe.jpg" alt="Coach Joe" loading="lazy" style="object-position:center top"></div><h3>Joe</h3><p class="role"><span class="ph">Coach</span></p><p class="bio"><span class="ph">Bio to come.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FEATURES ================= -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="label">What We Offer</div>
+        <h2 class="display-md">Everything You Need To <span class="red">Crush Your Goals</span></h2>
+      </div>
+      <div class="features">
+        <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div><h3 class="heading-md">41 Classes a Week</h3><p>CrossFit, Hyrox and Raw Strength from 6am, plus partner WODs every Saturday, so there's always a class that fits.</p></div>
+        <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div><h3 class="heading-md">10,000 sq ft Facility</h3><p>One of the biggest CrossFit spaces in Ireland, with room for everyone in every class.</p></div>
+        <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M17.5 6.5v11M3 9.5v5M21 9.5v5M6.5 12h11"/></svg></div><h3 class="heading-md">Top Equipment</h3><p>Everything you need to train for CrossFit, Hyrox and general fitness under one roof.</p></div>
+        <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg></div><h3 class="heading-md">Beginners Classes</h3><p>Dedicated CrossFit Beginners classes every Monday and Wednesday at 7:30pm, where coaches teach every movement from the ground up.</p></div>
+        <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></div><h3 class="heading-md">No-Pressure Intro</h3><p>Every new member starts with an intro: meet a coach, talk through your goals and see the gym before you commit to anything.</p></div>
+        <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4.4 0-8-3.6-8-8 0-3 2-5.5 4.5-5.5 1.4 0 2.4.6 3.5.6s2.1-.6 3.5-.6C18 7.5 20 10 20 13c0 4.4-3.6 8-8 8z"/><path d="M12 7.5c0-2 1-4 3-4.5"/></svg></div><h3 class="heading-md">Nutrition Support</h3><p>Practical advice to help you fuel your training and see results outside the gym too.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TIMETABLE ================= -->
+  <section id="timetable" class="tt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="label">Timetable</div>
+        <h2 class="display-md">Find A Class <span class="red">That Fits</span></h2>
+        <p>41 classes a week across CrossFit, Hyrox, Raw Strength and Beginners, from 6am Monday to Sunday morning Hyrox.</p>
+      </div>
+      <div class="days" role="tablist" aria-label="Day of the week"></div>
+      <div class="slots" id="slots" role="tabpanel"></div>
+      <div class="tt-legend"><span class="t-cf">CrossFit</span><span class="t-hy">Hyrox</span><span class="t-rs">Raw Strength</span><span class="t-bg">Beginners</span></div>
+    </div>
+  </section>
+
+  <!-- ================= BOOK AN INTRO ================= -->
+  <section id="book-intro" class="light">
+    <div class="wrap trial">
+      <div class="reveal">
+        <div class="label">Book An Intro</div>
+        <h2 class="display-md">Start With <span class="red">An Intro</span></h2>
+        <p class="body-lg" style="color:var(--ink-3);margin-top:16px">Tell us a bit about yourself and a coach will be in touch to book your intro. You'll sit down with a coach, talk through your goals and find the right starting point. No pressure and no sales pitch.</p>
+        <ul class="ticks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg>Meet a coach and talk through your goals</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg>Find the right class and starting point for you</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg>See the gym and meet the community</li>
+        </ul>
+      </div>
+      <form id="trial-form" class="reveal" novalidate>
+        <div class="fields" style="display:grid;gap:16px">
+          <label>Full name<input name="name" required autocomplete="name"></label>
+          <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+          <label>Email<input name="email" type="email" required autocomplete="email"></label>
+          <label>What are you interested in?
+            <select name="interest">
+              <option>CrossFit classes</option>
+              <option>Hyrox</option>
+              <option>Personal training</option>
+              <option>Nutrition</option>
+              <option>Not sure yet</option>
+            </select>
+          </label>
+          <label>Anything we should know? <span class="small">(optional)</span><textarea name="message" placeholder="Goals, injuries, best times for you…"></textarea></label>
+          <button type="submit" class="btn btn-red btn-lg">Book My Intro</button>
+          <p class="small">We'll only use your details to contact you about your intro.</p>
+        </div>
+        <div class="form-done" role="status" aria-live="polite">
+          <h3 class="heading-xl">Thanks, we'll be in touch!</h3>
+          <p style="color:var(--ink-3)">A coach will be in touch shortly to book your intro.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="label">FAQ</div>
+        <h2 class="display-md">Frequently Asked Questions</h2>
+        <p>Everything you need to know before getting started.</p>
+      </div>
+      <div class="faq">
+        <details class="reveal"><summary>Do I need to be fit to start?</summary><p>Not at all. Every workout is scaled to your level, and we run dedicated CrossFit Beginners classes every Monday and Wednesday at 7:30pm. Lots of our members had never lifted a barbell before joining.</p></details>
+        <details class="reveal"><summary>How do I get started?</summary><p>Book an intro using the form above. A coach will get in touch, find a time that suits you and take you through everything you need to get started.</p></details>
+        <details class="reveal"><summary>How often should I come?</summary><p>Most members get the best results from 3 to 5 classes a week. Your coach will help you build a routine that fits your goals and your schedule.</p></details>
+        <details class="reveal"><summary>What happens in a class?</summary><p>Classes run for 60 minutes: a warm-up, a strength or skill piece, then the workout of the day. A coach leads the whole session and scales everything to suit you.</p></details>
+        <details class="reveal"><summary>Do you do Hyrox training?</summary><p>Yes. Whether you're doing your first Hyrox or chasing a faster time, we can help you prepare with structured training for the running and the stations.</p></details>
+        <details class="reveal"><summary>What should I bring?</summary><p>Comfortable gym clothes, trainers and a water bottle. That's it.</p></details>
+        <details class="reveal"><summary>How much does membership cost?</summary><p>We have options to suit different schedules and goals. Book an intro and we'll talk you through what fits you best.</p></details>
+        <details class="reveal"><summary>Where are you and is there parking?</summary><p>We're at Unit 25, Mahon Industrial Estate, Portadown BT62 3EH. Look for the 80/20 sign over the big shutter door. There's parking right outside.</p></details>
+        <details class="reveal"><summary>Do you offer personal training?</summary><p>Yes, we offer one-to-one coaching for anyone who wants a programme built completely around them. Get in touch to find out more.</p></details>
+      </div>
+      <p class="faq-foot">Still have questions? <a href="#contact">Get in touch.</a></p>
+    </div>
+  </section>
+
+  <!-- ================= MAP ================= -->
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="label">Find Us</div>
+        <h2 class="display-md">Come Say Hello</h2>
+        <p>Unit 25, Mahon Industrial Estate, Portadown BT62 3EH. Easy to reach from Lurgan, Craigavon, Banbridge and Armagh, with parking right outside. Questions? Call <a href="tel:+447742063331" style="color:var(--red);font-weight:700">07742 063331</a>.</p>
+      </div>
+      <div class="map reveal">
+        <iframe title="Map showing CrossFit 8020, Mahon Industrial Estate, Portadown" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=CrossFit%208020%2C%20Mahon%20Industrial%20Estate%2C%20Portadown%20BT62%203EH&z=15&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#top" class="logo-tile" aria-label="CrossFit 8020 home"><img src="images/logo-8020.svg" alt="8020"></a>
+        <p style="margin:16px 0 20px;max-width:340px">Coached CrossFit and Hyrox classes for every level in Portadown. The best hour of your day.</p>
+        <ul class="contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Unit 25, Mahon Industrial Estate, Portadown, Co. Armagh BT62 3EH</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+447742063331">07742 063331</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:crossfit8020coaches@gmail.com">crossfit8020coaches@gmail.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#coaches">Coaches</a></li>
+          <li><a href="#timetable">Timetable</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#book-intro">Book an Intro</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our Programs</h4>
+        <ul>
+          <li><a href="#programs">CrossFit Classes</a></li>
+          <li><a href="#programs">Hyrox</a></li>
+          <li><a href="#programs">Personal Training</a></li>
+          <li><a href="#programs">Nutrition</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Class Times</h4>
+        <ul class="hours">
+          <li><span>Mon – Fri</span><span>6:00am – 7:30pm</span></li>
+          <li><span>Saturday</span><span>7:00am – 9:00am</span></li>
+          <li><span>Sunday</span><span>8:00am</span></li>
+        </ul>
+        <h4 style="margin-top:26px;margin-bottom:0">Follow Us</h4>
+        <div class="socials">
+          <a href="https://www.instagram.com/8020crossfit_hyrox/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+          <a href="https://www.facebook.com/Crossfit8020/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 1-1h2V2.2h-2.8C11.1 2.2 10.4 4.5 10.4 6v2.5H8V12h2.4v9.8H14V12h2.7l.4-3.5H14z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> CrossFit 8020. All rights reserved.</span>
+      <span>CrossFit is a registered trademark of CrossFit, LLC.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="sticky-cta"><a href="#book-intro" class="btn btn-red btn-lg">Book An Intro</a></div>
+
+<script>
+  // Header background on scroll + mobile sticky CTA
+  const header = document.getElementById('header');
+  const sticky = document.getElementById('sticky-cta');
+  let introInView = false;
+  const onScroll = () => {
+    header.classList.toggle('scrolled', window.scrollY > 20);
+    sticky.classList.toggle('show', window.scrollY > window.innerHeight * 0.8 && !introInView);
+  };
+  new IntersectionObserver(([e]) => { introInView = e.isIntersecting; onScroll(); }, {threshold:.15})
+    .observe(document.getElementById('book-intro'));
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // Mobile menu
+  const burger = document.querySelector('.burger');
+  const mm = document.getElementById('mobile-menu');
+  burger.addEventListener('click', () => {
+    const open = mm.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+    if (open) header.classList.add('scrolled');
+  });
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.remove('open'); burger.setAttribute('aria-expanded', false); }));
+
+  // Photo slots: if a photo hasn't been uploaded yet, show a labelled placeholder
+  document.querySelectorAll('.img img').forEach(img => {
+    const mark = () => { img.parentElement.classList.add('missing'); img.remove(); };
+    if (img.complete && img.naturalWidth === 0) mark(); else img.addEventListener('error', mark);
+  });
+
+  // Scroll reveal
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+  }), {threshold:.1, rootMargin:'0px 0px -50px 0px'});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Timetable: SAMPLE DATA. Replace with the real class times.
+  // Timetable from 8020's class timetable graphic. [time, class, type, note]
+  const timetable = {
+    Mon: [['6:00am','CrossFit','cf'],['7:00am','CrossFit','cf'],['9:30am','CrossFit','cf'],['4:30pm','CrossFit','cf'],['5:30pm','CrossFit','cf'],['6:30pm','CrossFit','cf'],['7:30pm','CrossFit','cf'],['7:30pm','CrossFit Beginners','bg']],
+    Tue: [['6:00am','CrossFit','cf'],['7:00am','Raw Strength','rs'],['9:30am','CrossFit','cf'],['4:30pm','CrossFit','cf'],['5:30pm','CrossFit','cf'],['6:30pm','Hyrox','hy'],['6:30pm','Raw Strength','rs']],
+    Wed: [['6:00am','CrossFit','cf'],['6:30am','Hyrox','hy'],['7:00am','CrossFit','cf'],['9:30am','CrossFit','cf'],['4:30pm','CrossFit','cf'],['5:30pm','CrossFit','cf'],['6:30pm','CrossFit','cf'],['7:30pm','CrossFit Beginners','bg']],
+    Thu: [['6:00am','Raw Strength','rs'],['7:00am','CrossFit','cf'],['9:30am','CrossFit','cf'],['4:30pm','CrossFit','cf'],['5:30pm','Hyrox','hy'],['5:30pm','Raw Strength','rs'],['6:30pm','CrossFit','cf']],
+    Fri: [['6:00am','CrossFit','cf'],['6:30am','Hyrox','hy'],['7:00am','CrossFit','cf'],['9:30am','CrossFit','cf'],['4:30pm','CrossFit','cf'],['5:30pm','CrossFit','cf'],['6:30pm','CrossFit','cf']],
+    Sat: [['7:00am','CrossFit Partner WOD','cf'],['8:00am','Hyrox Partner WOD','hy'],['9:00am','CrossFit Partner WOD','cf']],
+    Sun: [['8:00am','Hyrox','hy','90 min class']]
+  };
+  const daysEl = document.querySelector('.days'), slotsEl = document.getElementById('slots');
+  const names = Object.keys(timetable);
+  function show(day){
+    daysEl.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.day === day));
+    slotsEl.innerHTML = timetable[day].map(([t,c,k,n]) => `<div class="slot t-${k}"><b>${t}</b><span>${c}${n ? `<small>${n}</small>` : ''}</span></div>`).join('');
+  }
+  names.forEach(d => { const b = document.createElement('button'); b.type='button'; b.setAttribute('role','tab'); b.dataset.day=d; b.textContent=d; b.onclick=()=>show(d); daysEl.appendChild(b); });
+  show(names[(new Date().getDay() + 6) % 7]);
+
+  // Intro form: DEMO ONLY. Shows a thank-you but doesn't send anywhere yet.
+  // To go live: post to a Google Apps Script web app (like the PMI tools) or Formspree.
+  const form = document.getElementById('trial-form');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    form.querySelector('.fields').style.display = 'none';
+    form.querySelector('.form-done').style.display = 'block';
+  });
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
